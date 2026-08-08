@@ -15,7 +15,7 @@ const timeline: TimelineItem[] = [
   {
     years: "2026 / Present",
     company: "Amazon",
-    role: "Sr Product Manager, Cross-Border Delivery Experience",
+    role: "Sr Program Manager, Cross-Border Delivery Experience",
     context: "Global commerce, demand forecasting, supply-chain systems",
     detail:
       "I define requirements to integrate missing historical Cross-Border demand signals into Amazon's SCOT forecasting systems, partnering with science and SDE teams. The work is projected to reduce WAPE from 60% to 43% and increase Local In-Stock from 32% to 54%.",
@@ -24,7 +24,7 @@ const timeline: TimelineItem[] = [
   {
     years: "Jun to Sep 2025",
     company: "Amazon",
-    role: "Sr Product Manager Intern, Brand Abuse Prevention & Reporting",
+    role: "Sr Program Manager Intern, Brand Abuse Prevention & Reporting",
     context: "Brand abuse reporting, GenAI copilot, reporting UX",
     detail:
       "I analyzed user journeys across 3 IP-violation reporting flows serving 700K+ brands and 1.5M reports per year, mapping 23 paths and synthesizing 35+ customer interviews and 12 usability studies into a roadmap aligned across 15+ stakeholders. I investigated time-to-report anomalies that uncovered automated bot abuse on the Public Notice Forum, recommending verification controls projected to prevent $35M in revenue loss. I also built a GenAI reporting copilot to route users, prefill data, and collect evidence, projecting 23% lower time-to-submit and 4.66M minutes saved annually.",
