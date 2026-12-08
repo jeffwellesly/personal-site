@@ -1,0 +1,32 @@
+name: Monthly heartbeat
+
+# GitHub disables scheduled workflows in repos with no commits for 60 days.
+# This checks the live site is up and makes a small dated commit each month
+# so the repo never goes quiet that long. If the site check fails, the run
+# fails and GitHub emails the repo owner.
+on:
+  schedule:
+    - cron: "0 15 1 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check live site responds
+        run: curl -sfL --retry 3 --retry-delay 10 -o /dev/null "https://personal-site-tau-six-42.vercel.app/"
+
+      - name: Commit heartbeat
+        if: always()
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/heartbeat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/heartbeat
+          git commit -m "Monthly heartbeat"
+          git push
